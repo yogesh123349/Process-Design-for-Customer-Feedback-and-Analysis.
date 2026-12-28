@@ -1,0 +1,6 @@
+﻿Priority,Owner and timing,Work and acceptance condition
+P0,"IT and privacy, week 1","Provision the test tenant. Verify restricted identities, anonymous storage, retention and zero direct customer details in the model."
+P0,"Research, week 2","Test keyboard and screen readers, confirm consent comprehension and remove critical barriers."
+P1,"Operations, weeks 3–4",Pilot pickup confirmations and fallback drivers. Compare low logistics rates with matched routes. Review every missed handover.
+P1,"Analyst, month 2",Validate text tags against human labels. Add a not-used response with revised denominators if the pilot requires it.
+P2,"Sponsor, month 3","Review response and closure targets, cost and supplier mix. Expand only after all critical defects close."

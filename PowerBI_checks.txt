@@ -1,0 +1,10 @@
+Power BI model validation | Synthetic baseline
+
+38 480 3168
+Embedded data and refresh source verified.
+87 visuals Counter({'card': 30, 'slicer': 25, 'textbox': 11, 'clusteredBarChart': 9, 'lineChart': 4, 'tableEx': 4, 'clusteredColumnChart': 4})
+686 measures and slices verified
+Filter pairs and linked services 264
+
+Checks passed using a separate PBIX reader and an offline DAX evaluator.
+No Windows Desktop rendering or interactive UI acceptance test was performed.

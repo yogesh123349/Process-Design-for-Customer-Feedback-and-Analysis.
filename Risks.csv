@@ -1,0 +1,7 @@
+﻿Risk,Likelihood / impact,Control and owner
+Re-identification,Medium / high,Privacy lead blocks raw exports and checks small groups.
+Lost case,Medium / high,IT reconciles completed forms with cases and failed runs daily.
+Duplicate notice,Medium / medium,Flow owner verifies sent items before replay.
+Missed safety issue,Low / high,Duty manager reviews low scores and checks the emergency channel.
+Participation bias,High / medium,Analyst compares respondents with the invited mix.
+Access barrier,Medium / high,Research lead retests assistive technology before release.

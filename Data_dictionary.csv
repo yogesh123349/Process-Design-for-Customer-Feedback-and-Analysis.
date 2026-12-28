@@ -1,0 +1,42 @@
+﻿Entity,Field,SQLType,PK,FK,Required,Description,Example
+Vendor,VendorID,TEXT,1,,Yes,Fictional transport provider key,V0
+Vendor,VendorName,TEXT,,,Yes,Display name of transport provider,Copper Trail
+Booking,BookingID,TEXT,1,,Yes,Restricted trip reference. One invitation per booking,B0001
+Booking,TripDate,TEXT,,,Yes,Trip completion date in ISO format,2026-03-22
+Booking,Destination,TEXT,,,Yes,Primary destination,Hampi
+Booking,Package,TEXT,,,Yes,Itinerary type,Wildlife
+Booking,Travellers,INTEGER,,,Yes,"Party size, positive integer",3
+Booking,VendorID,TEXT,,Vendor,Yes,Fictional transport provider key,V3
+Booking,Variant,TEXT,,,Yes,Assigned invitation version A or B,A
+Booking,Started,INTEGER,,,Yes,"Start observed, 1 for yes and 0 for no",1
+SurveyResponse,ResponseID,TEXT,1,,Yes,One accepted form per booking,R0002
+SurveyResponse,BookingID,TEXT,,Booking,Yes,Restricted trip reference. One invitation per booking,B0002
+SurveyResponse,SubmittedAt,TEXT,,,Yes,Submission time in UTC,2026-03-25T10:00:00+00:00
+SurveyResponse,Anonymous,TEXT,,,Yes,Yes suppresses contact and original text,No
+SurveyResponse,Consent,TEXT,,,Yes,Required affirmative agreement,Yes
+Feedback,FeedbackID,TEXT,1,,Yes,Unique set of answers,F0002
+Feedback,ResponseID,TEXT,,SurveyResponse,Yes,One accepted form per booking,R0002
+Feedback,Satisfaction,INTEGER,,,Yes,Overall trip satisfaction from 1 to 5,4
+Feedback,NPS,INTEGER,,,Yes,Recommendation likelihood from 0 to 10,8
+Feedback,CES,INTEGER,,,Yes,Ease of arranging travel from 1 to 7,5
+Feedback,Reason,TEXT,,,Conditional,Required for logistics of 1 or 2 only,Travel delay
+Feedback,Explanation,TEXT,,,No,Optional logistics detail for non-anonymous mode,The pickup was late
+Feedback,Comment,TEXT,,,No,Optional suggestion for non-anonymous mode,The refill point was great on the last day.
+Feedback,Sentiment,TEXT,,,Yes,"Positive, Negative, Neutral or Unrated",Unrated
+Feedback,Theme,TEXT,,,Yes,Dominant dictionary theme or Other,Other
+Feedback,Keyword,TEXT,,,Yes,First matched token in winning theme or Other,Other
+ServiceCategory,CategoryID,TEXT,1,,Yes,Service key used by rating and dashboard,Accommodation
+ServiceCategory,Label,TEXT,,,Yes,Survey wording for the service,Holiday planning
+Rating,FeedbackID,TEXT,1,Feedback,Yes,Unique set of answers,F0002
+Rating,CategoryID,TEXT,2,ServiceCategory,Yes,Service key used by rating and dashboard,Accommodation
+Rating,Score,INTEGER,,,Yes,Service satisfaction from 1 to 5,4
+Issue,IssueID,TEXT,1,,Yes,Single recovery case key,I0003
+Issue,FeedbackID,TEXT,,Feedback,Yes,Unique set of answers,F0003
+Issue,Category,TEXT,,,Yes,Highest priority routing reason,Service recovery
+Issue,Team,TEXT,,,Yes,Assigned operational queue,Support
+Issue,Status,TEXT,,,Yes,"Open, In progress or Resolved",Resolved
+Issue,Hours,INTEGER,,,Conditional,Elapsed hours from opening to closure. Required if resolved,41
+AutomationLog,LogID,INTEGER,1,,Yes,Sequential audit event key,1
+AutomationLog,ResponseID,TEXT,,SurveyResponse,Yes,One accepted form per booking,R0273
+AutomationLog,Event,TEXT,,,Yes,"Accepted, Duplicate, Queued or Delivered to local inbox",Accepted
+AutomationLog,EventAt,TEXT,,,Yes,"UTC processing timestamp, simulated by submission time in seed data",2026-03-25T10:00:00+00:00

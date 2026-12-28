@@ -1,0 +1,23 @@
+YOGESH YADAV    /    MICROSOFT OFFLINE EDITION
+Process Design for Customer Feedback and Analysis
+
+1. ZIP ko Extract All karo. Yogesh_Yadav_Offline.xlsx ko Excel Desktop mein kholo.
+2. Neeche Survey tab par click karo. C26 mein No ki jagah Yes select karo.
+3. Cases tab mein Operations aur Dashboard mein 289 responses aur 75 cases dekho.
+4. C26 wapas No karne se example reset hota hai. Changes rakhne ke liye Ctrl+S dabao.
+
+The workbook needs no VBA, web connection, online survey or cloud workflow.
+An installed, working copy of Excel is needed for editing. The PDF preview is for viewing.
+Use fictional data only. Keep the workbook with the reviewer. Do not give a shared
+workbook containing previous answers to a participant. Use separate printed survey
+copies and enter only approved scores, categories and tone. No alert leaves Excel.
+
+Read Offline_Guide.pdf for this edition. The report and slides describe the original
+prototype and proposed rollout. Browser screenshots in those materials are separate
+from the Excel workbook and the Power BI file. The Power BI preview is a reconstruction.
+The Power BI report opens with a fixed synthetic sample. The optional query files in
+02_Power_BI are for connecting a copy to a saved Excel file.
+
+Scope: Excel provides the local survey, case decisions, status tracking and dashboard.
+This package does not include a live Forms URL, a deployed cloud flow or its screenshots.
+Participant testing and native Microsoft Desktop rendering remain unverified.

@@ -1,0 +1,14 @@
+﻿Step,Cumulative change on Survey,Entry,Team,Status,Responses,Cases,Result
+1,Open file,Draft,,,288,74,Pass
+2,C26 = Yes,Accepted,Operations,Open,289,75,Pass
+3,C17 = 2,Accepted,Duty manager,Open,289,75,Pass
+4,C29 = Resolved,Accepted,Duty manager,Resolved,289,75,Pass
+5,"C29 = clear, C22 = clear",Check reason,,,288,74,Pass
+6,"C17 = 5, C21 = 3",Accepted,No case,,289,74,Pass
+7,C23 = 0,Accepted,Support,Open,289,75,Pass
+8,C23 = clear,Check scores,,,288,74,Pass
+9,"C23 = 9, C25 = Negative",Accepted,Support,Open,289,75,Pass
+10,C8 = No,Declined,,,288,74,Pass
+11,"C8 = Yes, C20 = 3.5",Check scores,,,288,74,Pass
+12,"C20 = 5, C26 = No",Draft,,,288,74,Pass
+13,"Copy C8:C26 to N8:N26, then N26 = Yes",Accepted,Support,Open,289,75,Pass

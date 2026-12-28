@@ -1,0 +1,23 @@
+﻿TestID,Name,Procedure,Expected,Actual,Status,Remarks
+TC-01,Accessibility,"Use forced colours and mobile width. Tab through controls, verify accessible labels and repeat with NVDA or JAWS.","Labels announced, keyboard access and no visual-only cues","Chromium at 375 px, forced colours, first field reached with Tab and all form controls labelled. Screen reader pending.",Partial,Manual WCAG review and real devices required
+TC-02,Conditional logistics,"Choose 2, select Travel delay and submit",Follow-up visible and category saved in one case,"One Operations case, temporary total 75",Pass,Local browser and SQLite
+TC-03,Anonymous handling,"Select Yes, submit text, inspect storage and projection",No identity or comment in stored feedback and no trip key on dashboard,Both text columns null. No contact or booking fields in projection,Pass,Booking key remains restricted in operations
+TC-04,Positive feedback,"All ratings 5, NPS 10",Accept without an issue,Accepted without alert,Pass,In-memory database
+TC-05,Incomplete submission,Leave booking service score blank,Reject before write,Validation error returned,Pass,Server validation
+TC-06,Invalid score,Send NPS 11 and CES 0 separately,Reject each,Both rejected,Pass,Also tested baseline safety and logistics errors
+TC-07,Replay,Post same booking twice,One accepted response,Duplicate outcome recorded,Pass,Unique constraint and log
+TC-08,Missing booking,Submit blank booking code,Reject,Missing or invalid booking,Pass,Required metadata
+TC-09,Workflow recovery,Interrupt case persistence and retry same booking,Retry succeeds without duplicate,Single support case after retry,Pass,Simulated local fault
+TC-10,Database failure,Abort Issue insertion with test trigger,Roll back the whole write,No survey row survived,Pass,No remote DB tested
+TC-11,Notification failure,"Raise delivery error, retry twice",Keep unsent events and deliver each once,Three pending then three distinct deliveries,Pass,Local sink only
+TC-12,Report accuracy,Compare SQL aggregates and eight overview cards,"288 responses, 74 cases, 72.2% CSAT, 31.6 NPS",SQL and browser agree,Pass,See metrics.json
+TC-13,Data privacy,"Scan output columns, verify anonymous rows","No operational keys or raw text, anonymous text null",No disallowed columns or stored anonymous text,Pass,No manual export access review
+TC-14,Boundary reset,Change logistics from 1 to 3 and send stale reason,Hide prompt and discard reason,Hidden and stored null,Pass,Browser plus server
+TC-15,Missing issue,Submit logistics 1 without reason,Reject,Validation error,Pass,Server
+TC-16,Safety override,Send safety 1 and logistics 2 together,Duty manager takes priority,Duty manager queued,Pass,Local
+TC-17,No consent,Send No,No accepted feedback,Rejected,Pass,Server
+TC-18,Negative comment,Submit poor communication with high ratings,Open support case,Support queued,Pass,English lexicon
+TC-19,Drill-through,Choose Coorg then Back to summary,53 trips then 288,53 and 288 displayed,Pass,Chromium
+TC-20,Unknown booking,Send B9999,Reject,Rejected,Pass,Unknown code
+TC-21,Cloud acceptance,"Check real form, flow run, permissions and refresh",Approved tenant evidence,No live connections,Not run,Requires deployment
+TC-22,Human pilot,"Observe consent, low rating, correction and submission",Measure time and errors,No participants,Not run,Plan in pilot report

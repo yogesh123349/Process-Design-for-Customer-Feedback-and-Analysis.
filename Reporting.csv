@@ -1,0 +1,481 @@
+﻿Month,Destination,Package,Vendor,Variant,Started,Completed,Satisfaction,NPS,CES,Sentiment,Theme,Keyword,Reason,Category,Status,Hours,Planning,Booking,Accommodation,Transport,Guide,Support,Safety,Authenticity,Sustainability,Value,Logistics
+2026-01,Coorg,Trekking,Copper Trail,A,1,1,5,10,6,Positive,Support,coordinator,,,,,4,5,5,3,4,4,5,4,4,5,3
+2026-01,Coorg,Slow travel,Pine Loop,A,1,1,3,6,6,Negative,Booking,booking,Booking cancellation,Booking cancellation,In progress,,3,4,4,3,4,4,5,3,4,4,2
+2026-01,Coorg,Trekking,Riverbend Cabs,B,1,1,5,10,5,Positive,Support,coordinator,,,,,5,5,4,4,4,5,5,5,4,5,4
+2026-01,Coorg,Slow travel,Riverbend Cabs,B,1,1,3,5,4,Negative,Booking,booking,Booking cancellation,Booking cancellation,Resolved,36,3,3,3,3,3,4,3,4,2,3,2
+2026-01,Hampi,Slow travel,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Hampi,Trekking,Copper Trail,B,1,1,3,8,6,Neutral,Activities,village,,,,,4,4,4,4,5,4,5,5,5,5,4
+2026-01,Hampi,Trekking,Copper Trail,B,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Hampi,Slow travel,Juniper Wheels,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Hampi,Slow travel,Juniper Wheels,B,1,1,3,8,6,Neutral,Transport,van,,,,,4,3,4,4,4,3,5,4,4,5,3
+2026-01,Hampi,Wildlife,Juniper Wheels,B,1,1,4,9,7,Positive,Transport,driver,,,,,4,3,4,4,3,4,4,4,4,4,3
+2026-01,Hampi,Trekking,Juniper Wheels,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Hampi,Wildlife,Pine Loop,B,1,1,3,9,6,Neutral,Other,Other,,,,,4,5,5,5,5,5,4,4,4,5,5
+2026-01,Hampi,Wildlife,Pine Loop,B,1,1,4,8,6,Positive,Activities,guide,,,,,4,3,5,4,4,5,4,4,4,4,3
+2026-01,Hampi,Wildlife,Riverbend Cabs,B,1,1,5,10,7,Positive,Booking,booking,,,,,5,5,5,5,5,5,5,5,5,5,4
+2026-01,Hampi,Trekking,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Sikkim,Wildlife,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Sikkim,Trekking,Juniper Wheels,A,1,1,5,10,6,Positive,Sustainability,refill,,,,,5,4,4,4,5,5,4,4,5,4,4
+2026-01,Sikkim,Heritage,Juniper Wheels,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Sikkim,Slow travel,Pine Loop,A,1,1,5,10,7,Positive,Transport,driver,,,,,5,4,4,4,4,5,5,4,3,3,4
+2026-01,Sikkim,Slow travel,Pine Loop,A,1,1,4,8,6,Positive,Support,support,,,,,3,3,4,3,5,3,5,5,4,4,3
+2026-01,Sikkim,Slow travel,Pine Loop,A,1,1,2,4,5,Negative,Safety,unsafe,,Safety,Open,,4,4,4,4,4,4,2,4,3,4,4
+2026-01,Sikkim,Heritage,Riverbend Cabs,A,1,1,2,4,4,Unrated,Other,Other,Poor coordination,Poor coordination,Resolved,78,3,4,3,3,2,4,4,4,3,3,2
+2026-01,Sikkim,Slow travel,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Sikkim,Wildlife,Riverbend Cabs,A,1,1,5,10,7,Positive,Transport,driver,,,,,4,4,5,5,5,4,5,5,5,5,3
+2026-01,Spiti,Wildlife,Juniper Wheels,B,1,1,4,9,6,Positive,Transport,driver,,,,,5,4,3,4,4,3,4,4,3,3,3
+2026-01,Spiti,Wildlife,Juniper Wheels,B,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Spiti,Slow travel,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Spiti,Wildlife,Juniper Wheels,A,1,1,4,6,6,Unrated,Other,Other,,Service recovery,Resolved,13,4,5,4,4,4,4,5,4,4,4,4
+2026-01,Spiti,Trekking,Pine Loop,A,1,1,5,10,6,Positive,Support,coordinator,,,,,4,4,4,3,3,3,5,4,3,4,3
+2026-01,Spiti,Trekking,Riverbend Cabs,A,1,1,5,10,5,Unrated,Other,Other,,,,,5,4,4,4,3,4,5,5,5,4,4
+2026-01,Wayanad,Trekking,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Wayanad,Trekking,Juniper Wheels,B,1,1,3,6,4,Negative,Transport,driver,Driver problem,Driver problem,Resolved,78,4,4,3,3,3,3,3,4,3,4,2
+2026-01,Wayanad,Wildlife,Juniper Wheels,B,1,1,5,10,6,Positive,Booking,booking,,,,,4,4,5,4,4,5,5,5,5,5,5
+2026-01,Wayanad,Trekking,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Ziro,Wildlife,Copper Trail,A,1,1,5,10,7,Positive,Support,coordinator,,,,,5,5,4,5,4,5,5,5,5,5,5
+2026-01,Ziro,Trekking,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Ziro,Heritage,Juniper Wheels,A,1,1,4,8,7,Positive,Accommodation,hotel,,,,,3,5,5,4,3,4,5,4,4,5,5
+2026-01,Ziro,Slow travel,Juniper Wheels,A,1,1,5,7,7,Positive,Activities,village,,,,,5,5,5,3,4,3,5,5,4,5,3
+2026-01,Ziro,Wildlife,Juniper Wheels,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Ziro,Wildlife,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Ziro,Slow travel,Pine Loop,A,1,1,3,5,7,Neutral,Other,Other,,Service recovery,Resolved,65,5,5,4,5,4,5,5,5,4,4,4
+2026-01,Ziro,Trekking,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-01,Ziro,Trekking,Riverbend Cabs,B,1,1,4,10,5,Positive,Sustainability,refill,,,,,4,3,3,4,5,5,5,5,4,4,4
+2026-01,Ziro,Wildlife,Riverbend Cabs,A,1,1,4,7,5,Positive,Sustainability,refill,,,,,4,5,5,4,4,5,4,3,5,3,3
+2026-01,Ziro,Slow travel,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Coorg,Slow travel,Copper Trail,B,1,1,5,9,6,Positive,Transport,driver,,,,,5,4,5,4,5,5,5,5,3,4,4
+2026-02,Coorg,Wildlife,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Coorg,Slow travel,Juniper Wheels,A,1,1,5,9,5,Positive,Sustainability,refill,,,,,4,4,4,4,4,3,5,4,4,4,4
+2026-02,Coorg,Heritage,Juniper Wheels,A,1,1,5,10,7,Positive,Transport,driver,,,,,5,5,4,5,5,5,5,5,5,5,5
+2026-02,Coorg,Heritage,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Hampi,Slow travel,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Hampi,Heritage,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Hampi,Wildlife,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Hampi,Trekking,Juniper Wheels,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Hampi,Heritage,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Hampi,Trekking,Pine Loop,A,1,1,5,10,6,Positive,Activities,village,,,,,3,5,5,3,4,4,5,5,4,4,3
+2026-02,Hampi,Trekking,Riverbend Cabs,A,1,1,3,5,4,Negative,Accommodation,room,Accommodation issue,Accommodation issue,Resolved,75,4,3,4,3,3,3,4,3,2,4,2
+2026-02,Hampi,Heritage,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Sikkim,Heritage,Copper Trail,A,1,1,4,10,7,Positive,Accommodation,hotel,,,,,4,3,5,4,5,4,5,5,4,4,3
+2026-02,Sikkim,Wildlife,Copper Trail,B,1,1,4,7,7,Positive,Booking,booking,,,,,4,4,4,5,5,4,4,4,4,5,4
+2026-02,Sikkim,Slow travel,Pine Loop,A,1,1,4,7,6,Positive,Activities,guide,,,,,5,4,5,3,4,5,5,5,4,5,4
+2026-02,Sikkim,Wildlife,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Sikkim,Trekking,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Spiti,Wildlife,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Spiti,Heritage,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Spiti,Slow travel,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Spiti,Slow travel,Copper Trail,A,1,1,3,7,5,Negative,Accommodation,room,Accommodation issue,Accommodation issue,In progress,,3,3,3,2,2,3,3,3,2,3,2
+2026-02,Spiti,Trekking,Juniper Wheels,A,1,1,4,8,6,Negative,Transport,pickup,Travel delay,Travel delay,Resolved,13,4,3,5,3,5,4,5,5,3,3,2
+2026-02,Spiti,Trekking,Pine Loop,A,1,1,5,10,6,Positive,Activities,village,,,,,5,5,4,4,4,5,5,5,4,3,4
+2026-02,Spiti,Heritage,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Spiti,Wildlife,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Spiti,Heritage,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Spiti,Wildlife,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Spiti,Trekking,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Spiti,Wildlife,Riverbend Cabs,B,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Spiti,Heritage,Riverbend Cabs,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Wayanad,Wildlife,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Wayanad,Heritage,Copper Trail,B,1,1,3,5,5,Neutral,Other,Other,,Service recovery,Resolved,41,3,4,4,2,3,4,3,4,3,4,4
+2026-02,Wayanad,Trekking,Copper Trail,B,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Wayanad,Wildlife,Juniper Wheels,B,1,1,5,10,6,Positive,Support,coordinator,,,,,5,4,4,5,4,5,5,5,5,5,4
+2026-02,Wayanad,Slow travel,Juniper Wheels,A,1,1,5,10,5,Positive,Transport,driver,,,,,4,4,5,3,5,5,5,5,5,5,4
+2026-02,Wayanad,Slow travel,Pine Loop,A,1,1,4,9,5,Unrated,Other,Other,,,,,4,4,4,4,4,5,5,4,3,4,4
+2026-02,Wayanad,Slow travel,Pine Loop,B,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Wayanad,Heritage,Riverbend Cabs,A,1,1,5,9,7,Positive,Transport,driver,,,,,4,4,5,4,5,5,5,5,5,5,4
+2026-02,Wayanad,Trekking,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Wayanad,Trekking,Riverbend Cabs,A,1,1,5,9,6,Positive,Activities,guide,,,,,4,4,5,4,5,5,5,4,4,5,4
+2026-02,Wayanad,Slow travel,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Ziro,Heritage,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Ziro,Trekking,Juniper Wheels,B,1,1,3,6,5,Neutral,Accommodation,room,,Service recovery,Resolved,37,3,4,4,4,3,4,4,4,4,2,4
+2026-02,Ziro,Trekking,Juniper Wheels,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Ziro,Heritage,Pine Loop,B,1,1,3,8,5,Neutral,Other,Other,,,,,3,3,4,3,4,4,5,3,3,4,3
+2026-02,Ziro,Trekking,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-02,Ziro,Slow travel,Pine Loop,A,1,1,3,5,4,Negative,Booking,booking,Booking cancellation,Booking cancellation,Resolved,77,3,4,4,4,4,2,4,4,3,3,2
+2026-02,Ziro,Wildlife,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-03,Coorg,Trekking,Copper Trail,B,1,1,4,9,6,Positive,Transport,driver,,,,,4,4,4,5,3,5,5,5,4,4,4
+2026-03,Coorg,Heritage,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-03,Coorg,Heritage,Juniper Wheels,B,1,1,4,9,6,Positive,Activities,village,,,,,5,4,4,4,4,4,5,5,4,5,4
+2026-03,Coorg,Slow travel,Pine Loop,B,1,1,4,10,7,Positive,Support,support,,,,,4,4,4,5,4,4,5,4,3,4,4
+2026-03,Coorg,Wildlife,Riverbend Cabs,A,1,1,4,8,5,Positive,Activities,guide,,,,,3,3,3,4,4,3,3,4,4,4,3
+2026-03,Coorg,Wildlife,Riverbend Cabs,B,1,1,4,9,7,Positive,Transport,driver,,,,,4,3,5,3,4,5,4,4,4,5,4
+2026-03,Coorg,Trekking,Riverbend Cabs,B,1,1,5,9,6,Positive,Activities,guide,,,,,3,4,5,3,5,3,5,3,4,5,3
+2026-03,Coorg,Trekking,Riverbend Cabs,A,1,1,3,7,7,Neutral,Other,Other,,,,,4,4,4,3,4,4,5,3,3,4,3
+2026-03,Coorg,Slow travel,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-03,Hampi,Heritage,Copper Trail,A,1,1,4,7,5,Positive,Activities,guide,,,,,4,5,4,4,5,4,5,4,5,5,4
+2026-03,Hampi,Wildlife,Juniper Wheels,B,1,1,2,3,5,Unrated,Other,Other,Poor coordination,Poor coordination,Resolved,92,4,4,3,3,3,4,3,3,3,2,2
+2026-03,Hampi,Slow travel,Juniper Wheels,A,1,1,4,9,5,Positive,Activities,guide,,,,,3,2,4,4,3,4,5,4,3,4,3
+2026-03,Hampi,Heritage,Pine Loop,B,1,1,4,7,5,Positive,Activities,guide,,,,,4,5,3,3,4,5,4,4,4,4,4
+2026-03,Hampi,Wildlife,Pine Loop,A,1,1,4,8,5,Unrated,Other,Other,,,,,4,4,4,3,3,4,4,4,4,4,3
+2026-03,Hampi,Wildlife,Riverbend Cabs,B,1,1,4,9,6,Positive,Support,support,,,,,4,4,4,4,5,3,5,5,4,5,4
+2026-03,Hampi,Wildlife,Riverbend Cabs,A,1,1,3,6,5,Neutral,Activities,village,,Service recovery,Resolved,33,3,4,3,4,4,4,4,4,2,4,3
+2026-03,Sikkim,Trekking,Copper Trail,A,1,1,4,8,7,Positive,Activities,village,,,,,5,4,5,4,4,5,5,4,4,4,5
+2026-03,Sikkim,Heritage,Copper Trail,B,1,1,5,9,7,Positive,Support,support,,,,,2,5,4,3,5,4,5,4,4,4,5
+2026-03,Sikkim,Trekking,Copper Trail,B,1,1,4,8,5,Positive,Support,coordinator,,,,,4,4,3,2,2,4,4,3,2,3,3
+2026-03,Sikkim,Slow travel,Juniper Wheels,B,1,1,3,9,4,Neutral,Other,Other,,,,,3,4,4,3,3,4,4,3,3,4,3
+2026-03,Sikkim,Slow travel,Juniper Wheels,A,1,1,5,9,6,Positive,Support,coordinator,,,,,4,5,5,5,5,5,5,5,5,4,4
+2026-03,Sikkim,Trekking,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-03,Sikkim,Trekking,Riverbend Cabs,B,1,1,4,7,6,Positive,Booking,booking,,,,,3,4,4,3,4,4,5,3,5,5,3
+2026-03,Sikkim,Wildlife,Riverbend Cabs,B,1,1,3,6,6,Negative,Transport,pickup,Travel delay,Travel delay,Resolved,29,3,2,3,3,4,3,3,2,3,3,2
+2026-03,Spiti,Wildlife,Copper Trail,B,1,1,4,7,6,Positive,Activities,village,,,,,5,5,5,5,5,5,5,5,5,5,5
+2026-03,Spiti,Slow travel,Copper Trail,B,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-03,Spiti,Heritage,Copper Trail,B,1,1,3,7,6,Neutral,Transport,van,,,,,4,4,5,5,5,4,4,4,4,5,4
+2026-03,Spiti,Slow travel,Copper Trail,B,1,1,2,5,5,Unrated,Other,Other,,Service recovery,Open,,4,5,3,3,3,4,3,3,2,3,3
+2026-03,Spiti,Slow travel,Juniper Wheels,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-03,Spiti,Heritage,Juniper Wheels,B,1,1,4,8,5,Positive,Activities,guide,,,,,4,5,5,4,4,5,5,5,5,4,5
+2026-03,Spiti,Slow travel,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-03,Spiti,Slow travel,Juniper Wheels,A,1,1,5,10,5,Positive,Sustainability,refill,,,,,4,5,4,5,5,5,4,4,5,4,5
+2026-03,Spiti,Slow travel,Juniper Wheels,B,1,1,5,10,6,Positive,Transport,driver,,,,,4,4,4,3,4,3,5,3,4,4,4
+2026-03,Spiti,Wildlife,Riverbend Cabs,A,1,1,4,5,5,Negative,Accommodation,room,Accommodation issue,Accommodation issue,Resolved,69,3,3,2,2,3,3,3,5,3,3,2
+2026-03,Wayanad,Heritage,Copper Trail,B,1,1,5,10,7,Positive,Support,coordinator,,,,,5,5,4,4,5,5,5,5,5,5,5
+2026-03,Wayanad,Trekking,Copper Trail,A,1,1,3,6,5,Neutral,Transport,van,,Service recovery,Resolved,38,3,3,4,3,3,3,4,3,2,2,3
+2026-03,Wayanad,Trekking,Juniper Wheels,A,1,1,3,5,6,Neutral,Transport,van,,Service recovery,Resolved,90,4,4,4,3,5,4,5,3,3,5,3
+2026-03,Wayanad,Trekking,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-03,Wayanad,Slow travel,Pine Loop,B,1,1,5,9,7,Positive,Activities,guide,,,,,5,5,5,5,4,5,4,4,4,5,5
+2026-03,Wayanad,Heritage,Pine Loop,B,1,1,4,9,7,Positive,Transport,driver,,,,,5,4,5,4,5,3,5,5,5,4,4
+2026-03,Wayanad,Heritage,Pine Loop,A,1,1,5,10,6,Positive,Booking,booking,,,,,3,4,5,4,3,5,5,3,3,4,3
+2026-03,Wayanad,Wildlife,Riverbend Cabs,B,1,1,5,10,7,Positive,Accommodation,hotel,,,,,4,5,5,3,5,5,5,4,5,5,3
+2026-03,Wayanad,Heritage,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-03,Ziro,Trekking,Copper Trail,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-03,Ziro,Trekking,Copper Trail,B,1,1,5,8,7,Positive,Support,support,,,,,3,4,5,5,4,5,5,5,4,5,5
+2026-03,Ziro,Trekking,Juniper Wheels,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-03,Ziro,Trekking,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-03,Ziro,Trekking,Juniper Wheels,A,1,1,3,8,5,Neutral,Accommodation,room,,,,,4,3,3,3,5,5,4,5,3,3,3
+2026-03,Ziro,Heritage,Juniper Wheels,B,1,1,5,10,7,Positive,Booking,booking,,,,,5,5,5,5,5,4,5,5,5,5,4
+2026-03,Ziro,Heritage,Pine Loop,B,1,1,4,10,6,Positive,Support,coordinator,,,,,4,5,4,4,3,4,5,5,3,5,4
+2026-03,Ziro,Slow travel,Riverbend Cabs,B,1,1,4,8,7,Positive,Activities,village,,,,,5,5,5,4,5,5,5,5,5,5,4
+2026-03,Ziro,Wildlife,Riverbend Cabs,B,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Coorg,Slow travel,Copper Trail,A,1,1,5,10,6,Positive,Activities,guide,,,,,5,5,4,5,4,4,5,5,5,4,4
+2026-04,Coorg,Heritage,Copper Trail,B,1,1,3,5,5,Neutral,Other,Other,,Service recovery,In progress,,4,3,3,2,3,3,4,3,2,3,3
+2026-04,Coorg,Slow travel,Juniper Wheels,B,1,1,4,10,5,Positive,Activities,guide,,,,,3,4,4,3,4,4,4,4,4,4,3
+2026-04,Coorg,Trekking,Riverbend Cabs,A,1,1,3,8,5,Negative,Support,communication,Poor coordination,Poor coordination,Resolved,26,5,3,3,2,4,3,5,4,4,3,2
+2026-04,Coorg,Trekking,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Hampi,Wildlife,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Hampi,Heritage,Juniper Wheels,B,1,1,5,10,5,Positive,Activities,village,,,,,5,5,4,5,4,5,5,5,5,4,4
+2026-04,Hampi,Trekking,Juniper Wheels,A,1,1,5,10,6,Positive,Transport,driver,,,,,4,5,4,4,5,4,4,5,4,5,5
+2026-04,Hampi,Wildlife,Juniper Wheels,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Hampi,Heritage,Juniper Wheels,A,1,1,4,9,7,Positive,Activities,village,,,,,4,4,3,4,4,4,4,4,3,3,3
+2026-04,Hampi,Heritage,Pine Loop,B,1,1,5,10,6,Positive,Activities,guide,,,,,5,5,4,4,5,4,5,5,5,5,3
+2026-04,Hampi,Slow travel,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Hampi,Trekking,Pine Loop,B,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Hampi,Heritage,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Hampi,Heritage,Riverbend Cabs,B,1,1,5,9,6,Positive,Support,coordinator,,,,,5,4,4,4,3,4,4,4,3,4,3
+2026-04,Hampi,Wildlife,Riverbend Cabs,B,1,1,5,10,7,Positive,Sustainability,refill,,,,,5,5,5,5,5,5,5,5,5,5,4
+2026-04,Sikkim,Slow travel,Copper Trail,B,1,1,4,9,6,Positive,Transport,driver,,,,,5,4,4,4,4,4,5,5,5,4,4
+2026-04,Sikkim,Slow travel,Juniper Wheels,B,1,1,5,10,7,Positive,Accommodation,hotel,,,,,5,5,4,5,4,4,5,5,5,5,4
+2026-04,Sikkim,Trekking,Juniper Wheels,B,1,1,5,10,7,Positive,Support,coordinator,,,,,5,5,5,5,4,4,5,5,4,5,5
+2026-04,Sikkim,Trekking,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Sikkim,Heritage,Pine Loop,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Sikkim,Trekking,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Sikkim,Heritage,Pine Loop,B,1,1,3,6,5,Negative,Support,communication,Poor coordination,Poor coordination,In progress,,4,4,4,3,5,3,4,3,4,4,2
+2026-04,Sikkim,Heritage,Pine Loop,A,1,1,4,7,5,Positive,Booking,booking,,,,,3,3,3,3,4,3,5,2,3,3,3
+2026-04,Sikkim,Wildlife,Riverbend Cabs,B,1,1,3,6,6,Neutral,Activities,village,,Service recovery,Resolved,80,4,5,4,4,4,5,5,5,4,4,4
+2026-04,Spiti,Heritage,Copper Trail,B,1,1,4,9,7,Positive,Transport,driver,,,,,4,5,4,4,5,4,5,4,5,3,3
+2026-04,Spiti,Trekking,Copper Trail,B,1,1,5,10,7,Positive,Booking,booking,,,,,5,4,5,5,4,5,5,4,4,5,3
+2026-04,Spiti,Wildlife,Copper Trail,B,1,1,3,4,4,Negative,Transport,pickup,Travel delay,Travel delay,Resolved,35,4,3,3,3,5,3,5,3,1,3,2
+2026-04,Spiti,Trekking,Juniper Wheels,B,1,1,4,8,6,Positive,Transport,driver,,,,,4,4,5,5,4,5,5,4,4,3,5
+2026-04,Spiti,Heritage,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Spiti,Slow travel,Juniper Wheels,A,1,1,5,10,7,Positive,Support,coordinator,,,,,5,5,5,5,4,5,5,5,5,5,5
+2026-04,Spiti,Trekking,Pine Loop,B,1,1,5,10,6,Positive,Activities,village,,,,,4,4,5,4,5,4,5,5,4,4,4
+2026-04,Spiti,Heritage,Pine Loop,A,1,1,5,10,6,Unrated,Other,Other,,,,,4,5,4,4,5,5,5,5,4,5,4
+2026-04,Spiti,Wildlife,Pine Loop,B,1,1,4,8,6,Positive,Support,support,,,,,4,3,3,2,3,5,4,3,4,4,3
+2026-04,Spiti,Wildlife,Pine Loop,B,1,1,4,8,6,Positive,Sustainability,refill,,,,,3,4,3,3,3,4,4,3,2,3,4
+2026-04,Spiti,Wildlife,Riverbend Cabs,A,1,1,5,10,7,Positive,Activities,guide,,,,,5,5,5,5,5,5,5,5,5,5,4
+2026-04,Spiti,Trekking,Riverbend Cabs,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Wayanad,Wildlife,Copper Trail,A,1,1,5,10,7,Positive,Transport,driver,,,,,4,5,5,5,5,4,5,5,4,4,5
+2026-04,Wayanad,Trekking,Copper Trail,B,1,1,4,10,7,Positive,Activities,village,,,,,4,4,2,4,4,3,5,3,2,3,4
+2026-04,Wayanad,Trekking,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Wayanad,Slow travel,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Wayanad,Trekking,Riverbend Cabs,A,1,1,5,10,6,Positive,Support,coordinator,,,,,4,5,5,4,4,4,4,5,4,4,4
+2026-04,Wayanad,Wildlife,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Wayanad,Trekking,Riverbend Cabs,B,1,1,5,10,6,Positive,Support,coordinator,,,,,4,5,5,5,5,5,5,4,4,5,4
+2026-04,Ziro,Wildlife,Copper Trail,B,1,1,2,5,5,Negative,Support,updates,,Service recovery,Resolved,90,3,3,4,3,3,3,4,3,2,3,3
+2026-04,Ziro,Slow travel,Copper Trail,B,1,1,2,5,4,Negative,Accommodation,hotel,,Service recovery,Resolved,91,3,4,4,4,3,4,5,3,2,4,4
+2026-04,Ziro,Slow travel,Copper Trail,A,1,1,3,7,5,Neutral,Accommodation,room,,,,,4,3,4,5,5,5,5,4,4,5,4
+2026-04,Ziro,Wildlife,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Ziro,Wildlife,Juniper Wheels,A,1,1,4,9,6,Positive,Accommodation,hotel,,,,,4,4,3,4,4,4,5,4,3,4,3
+2026-04,Ziro,Trekking,Juniper Wheels,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-04,Ziro,Slow travel,Juniper Wheels,B,1,1,4,8,5,Positive,Activities,village,,,,,4,5,5,3,4,4,5,3,4,4,4
+2026-04,Ziro,Slow travel,Riverbend Cabs,A,1,1,4,6,4,Negative,Support,communication,Poor coordination,Poor coordination,Resolved,12,3,4,3,3,3,4,3,5,3,5,2
+2026-05,Coorg,Wildlife,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Coorg,Wildlife,Copper Trail,B,1,1,4,7,6,Unrated,Other,Other,,,,,5,5,5,5,5,4,4,5,5,5,5
+2026-05,Coorg,Heritage,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Coorg,Trekking,Juniper Wheels,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Coorg,Wildlife,Juniper Wheels,B,1,1,3,5,4,Unrated,Other,Other,,Service recovery,Resolved,38,4,4,4,4,3,3,5,3,4,5,4
+2026-05,Coorg,Wildlife,Juniper Wheels,A,1,1,4,10,5,Positive,Sustainability,refill,,,,,4,2,3,3,3,3,4,3,2,4,3
+2026-05,Coorg,Wildlife,Pine Loop,B,1,1,5,10,7,Positive,Activities,village,,,,,5,5,5,5,4,5,5,5,5,4,4
+2026-05,Coorg,Wildlife,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Coorg,Heritage,Pine Loop,A,1,1,5,8,5,Positive,Sustainability,refill,,,,,3,5,4,4,5,3,5,4,4,3,3
+2026-05,Coorg,Slow travel,Riverbend Cabs,B,1,1,3,7,6,Negative,Support,updates,Other,Other,Resolved,31,5,4,4,2,4,4,5,5,3,4,2
+2026-05,Coorg,Slow travel,Riverbend Cabs,B,1,1,4,9,5,Positive,Activities,guide,,,,,4,5,3,2,5,5,5,5,5,5,4
+2026-05,Coorg,Wildlife,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Coorg,Heritage,Riverbend Cabs,B,1,1,4,10,6,Positive,Activities,village,,,,,4,5,4,4,5,5,5,5,4,5,3
+2026-05,Hampi,Wildlife,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Hampi,Trekking,Pine Loop,B,1,1,4,8,7,Positive,Booking,booking,,,,,4,4,4,4,4,4,5,5,4,4,4
+2026-05,Sikkim,Trekking,Copper Trail,A,1,1,3,5,5,Neutral,Accommodation,room,,Service recovery,Resolved,50,3,3,4,3,3,4,5,3,4,4,3
+2026-05,Sikkim,Wildlife,Juniper Wheels,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Sikkim,Heritage,Juniper Wheels,A,1,1,3,7,5,Neutral,Transport,van,,,,,2,4,3,3,4,4,4,4,4,5,3
+2026-05,Sikkim,Slow travel,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Sikkim,Slow travel,Riverbend Cabs,B,1,1,2,5,5,Negative,Transport,pickup,Travel delay,Travel delay,Resolved,47,3,3,2,1,3,2,3,3,2,2,1
+2026-05,Sikkim,Slow travel,Riverbend Cabs,A,1,1,3,6,4,Negative,Accommodation,room,Accommodation issue,Accommodation issue,Resolved,45,5,4,4,2,3,4,4,3,3,4,2
+2026-05,Spiti,Wildlife,Copper Trail,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Spiti,Trekking,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Spiti,Slow travel,Juniper Wheels,B,1,1,3,6,4,Neutral,Activities,village,,Service recovery,Resolved,34,4,2,3,3,3,3,3,2,2,4,3
+2026-05,Spiti,Trekking,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Spiti,Heritage,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Spiti,Heritage,Riverbend Cabs,A,1,1,5,10,6,Positive,Sustainability,refill,,,,,4,5,4,3,3,4,5,4,4,3,3
+2026-05,Wayanad,Slow travel,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Wayanad,Slow travel,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Wayanad,Trekking,Copper Trail,B,1,1,4,9,5,Positive,Booking,booking,,,,,4,4,5,4,5,5,5,3,5,4,3
+2026-05,Wayanad,Wildlife,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Wayanad,Slow travel,Pine Loop,A,1,1,5,9,6,Positive,Activities,village,,,,,4,3,5,5,5,5,4,4,4,4,5
+2026-05,Wayanad,Wildlife,Pine Loop,B,1,1,5,10,6,Positive,Accommodation,hotel,,,,,5,5,4,4,5,5,5,4,3,5,4
+2026-05,Wayanad,Wildlife,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Wayanad,Heritage,Riverbend Cabs,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Ziro,Slow travel,Copper Trail,B,1,1,4,6,5,Positive,Activities,village,,Service recovery,Resolved,26,3,4,4,3,5,3,4,4,3,3,3
+2026-05,Ziro,Wildlife,Juniper Wheels,A,1,1,5,10,6,Positive,Activities,guide,,,,,4,5,5,3,5,4,5,4,4,3,3
+2026-05,Ziro,Heritage,Juniper Wheels,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Ziro,Wildlife,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-05,Ziro,Heritage,Pine Loop,A,1,1,3,7,7,Neutral,Other,Other,,,,,4,3,5,4,4,5,5,5,5,4,4
+2026-05,Ziro,Trekking,Pine Loop,A,1,1,4,9,7,Positive,Support,support,,,,,4,5,5,4,4,4,5,5,3,5,4
+2026-06,Coorg,Slow travel,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-06,Coorg,Slow travel,Juniper Wheels,A,1,1,4,8,7,Positive,Accommodation,hotel,,,,,5,5,5,4,4,4,4,5,4,5,3
+2026-06,Coorg,Slow travel,Pine Loop,B,1,1,3,7,5,Neutral,Activities,village,,,,,3,3,3,3,3,3,3,3,3,3,4
+2026-06,Coorg,Trekking,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-06,Coorg,Wildlife,Riverbend Cabs,A,1,1,4,10,6,Positive,Booking,booking,,,,,3,3,2,3,3,4,3,4,4,3,3
+2026-06,Coorg,Slow travel,Riverbend Cabs,A,1,1,3,6,6,Negative,Transport,pickup,Travel delay,Travel delay,Resolved,20,4,5,4,3,4,5,5,4,3,4,2
+2026-06,Coorg,Trekking,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-06,Coorg,Slow travel,Riverbend Cabs,B,1,1,5,10,6,Positive,Activities,village,,,,,5,4,5,4,5,5,5,4,4,5,4
+2026-06,Hampi,Slow travel,Juniper Wheels,A,1,1,5,10,5,Positive,Support,support,,,,,3,4,3,4,4,4,5,5,5,3,4
+2026-06,Hampi,Trekking,Pine Loop,A,1,1,5,10,7,Positive,Sustainability,refill,,,,,5,5,4,5,4,5,5,5,5,5,5
+2026-06,Hampi,Heritage,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-06,Sikkim,Wildlife,Juniper Wheels,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-06,Sikkim,Trekking,Juniper Wheels,A,1,1,4,9,6,Positive,Sustainability,refill,,,,,4,4,4,4,5,4,5,5,3,4,4
+2026-06,Sikkim,Slow travel,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-06,Sikkim,Wildlife,Juniper Wheels,A,1,1,3,9,5,Neutral,Other,Other,,,,,4,3,4,3,4,4,4,4,4,4,3
+2026-06,Sikkim,Heritage,Pine Loop,B,1,1,5,10,6,Positive,Transport,driver,,,,,4,4,4,5,4,4,5,3,4,5,3
+2026-06,Sikkim,Wildlife,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-06,Sikkim,Wildlife,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-06,Sikkim,Trekking,Pine Loop,B,1,1,4,9,6,Positive,Booking,booking,,,,,4,4,3,3,3,4,4,2,3,5,3
+2026-06,Spiti,Trekking,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-06,Spiti,Wildlife,Juniper Wheels,A,1,1,5,10,7,Positive,Sustainability,refill,,,,,5,5,5,5,5,5,5,5,5,5,5
+2026-06,Spiti,Wildlife,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-06,Spiti,Trekking,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-06,Spiti,Trekking,Pine Loop,A,1,1,5,10,5,Positive,Support,coordinator,,,,,4,4,5,4,4,5,5,5,4,5,5
+2026-06,Spiti,Slow travel,Riverbend Cabs,B,1,1,5,10,6,Positive,Booking,booking,,,,,4,5,4,4,4,5,5,5,4,4,3
+2026-06,Wayanad,Slow travel,Copper Trail,A,1,1,5,10,7,Positive,Support,support,,,,,5,5,5,4,5,5,5,5,5,5,5
+2026-06,Wayanad,Heritage,Juniper Wheels,A,1,1,5,9,7,Positive,Transport,driver,,,,,5,5,5,5,5,5,5,5,5,5,5
+2026-06,Wayanad,Slow travel,Pine Loop,B,1,1,3,8,4,Negative,Accommodation,room,Accommodation issue,Accommodation issue,Resolved,13,4,4,3,3,4,4,3,4,4,4,2
+2026-06,Wayanad,Slow travel,Pine Loop,A,1,1,5,10,7,Positive,Activities,guide,,,,,5,5,5,4,4,5,5,5,5,5,4
+2026-06,Ziro,Slow travel,Copper Trail,B,1,1,5,10,7,Positive,Activities,village,,,,,5,5,5,5,5,5,4,5,4,5,5
+2026-06,Ziro,Wildlife,Copper Trail,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-06,Ziro,Wildlife,Copper Trail,B,1,1,4,9,6,Unrated,Other,Other,,,,,5,5,5,3,5,3,5,5,5,4,3
+2026-06,Ziro,Heritage,Copper Trail,B,1,1,4,7,7,Positive,Sustainability,refill,,,,,5,4,5,5,5,5,5,5,4,5,4
+2026-06,Ziro,Heritage,Copper Trail,A,1,1,3,6,4,Negative,Booking,booking,Booking cancellation,Booking cancellation,Open,,4,3,5,3,4,2,5,4,3,4,2
+2026-06,Ziro,Heritage,Copper Trail,A,1,1,4,6,6,Positive,Booking,booking,,Service recovery,Resolved,72,4,5,4,4,4,4,4,5,4,4,4
+2026-06,Ziro,Trekking,Juniper Wheels,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-06,Ziro,Trekking,Juniper Wheels,B,1,1,4,8,6,Positive,Activities,village,,,,,4,5,5,4,3,4,4,4,4,5,3
+2026-06,Ziro,Slow travel,Juniper Wheels,B,1,1,4,9,6,Positive,Activities,guide,,,,,4,4,4,2,5,4,5,3,3,5,3
+2026-06,Ziro,Trekking,Pine Loop,B,1,1,4,7,5,Positive,Activities,guide,,,,,4,4,4,4,3,3,5,5,4,4,3
+2026-06,Ziro,Slow travel,Riverbend Cabs,B,1,1,4,10,7,Positive,Support,coordinator,,,,,5,5,5,4,5,5,5,4,4,5,4
+2026-06,Ziro,Trekking,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Coorg,Trekking,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Coorg,Wildlife,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Coorg,Slow travel,Juniper Wheels,A,1,1,5,10,6,Positive,Support,support,,,,,5,5,4,5,5,5,5,4,5,4,4
+2026-07,Coorg,Slow travel,Juniper Wheels,B,1,1,4,9,6,Positive,Activities,guide,,,,,4,5,4,4,5,4,5,5,4,5,4
+2026-07,Coorg,Wildlife,Pine Loop,A,1,1,3,7,6,Neutral,Activities,village,,,,,3,5,3,5,4,5,5,4,5,4,4
+2026-07,Coorg,Heritage,Pine Loop,A,1,1,5,10,7,Positive,Booking,booking,,,,,5,5,5,5,5,5,5,5,4,5,5
+2026-07,Coorg,Slow travel,Pine Loop,B,1,1,4,7,5,Positive,Activities,guide,,,,,5,5,5,3,4,5,4,4,5,4,4
+2026-07,Coorg,Trekking,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Coorg,Wildlife,Riverbend Cabs,A,1,1,4,7,6,Positive,Sustainability,refill,,,,,4,4,4,4,5,3,5,4,2,4,3
+2026-07,Hampi,Slow travel,Copper Trail,A,1,1,5,10,5,Positive,Transport,driver,,,,,3,3,4,3,3,5,5,4,3,4,3
+2026-07,Hampi,Wildlife,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Hampi,Slow travel,Juniper Wheels,A,1,1,4,10,5,Positive,Activities,guide,,,,,4,5,4,5,4,3,5,3,4,3,3
+2026-07,Hampi,Wildlife,Pine Loop,A,1,1,4,9,5,Positive,Activities,village,,,,,5,3,3,3,4,4,4,4,4,3,4
+2026-07,Hampi,Slow travel,Riverbend Cabs,A,1,1,4,7,6,Positive,Sustainability,refill,,,,,4,3,5,4,4,3,5,5,4,4,3
+2026-07,Sikkim,Wildlife,Copper Trail,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Sikkim,Trekking,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Sikkim,Wildlife,Juniper Wheels,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Sikkim,Slow travel,Juniper Wheels,B,1,1,5,10,5,Positive,Support,coordinator,,,,,5,5,5,5,5,5,5,4,5,4,5
+2026-07,Sikkim,Slow travel,Juniper Wheels,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Sikkim,Trekking,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Sikkim,Trekking,Pine Loop,A,1,1,5,10,4,Positive,Support,support,,,,,5,5,5,4,4,4,5,5,5,5,4
+2026-07,Sikkim,Slow travel,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Sikkim,Slow travel,Riverbend Cabs,A,1,1,1,3,3,Negative,Booking,booking,Booking cancellation,Booking cancellation,Resolved,62,4,3,3,2,2,3,4,2,2,2,2
+2026-07,Sikkim,Trekking,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Spiti,Trekking,Juniper Wheels,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Spiti,Slow travel,Juniper Wheels,B,1,1,5,9,7,Positive,Activities,guide,,,,,5,5,5,5,5,5,5,4,5,5,5
+2026-07,Spiti,Slow travel,Juniper Wheels,A,1,1,3,6,5,Unrated,Other,Other,,Service recovery,Resolved,35,3,3,3,3,4,3,4,3,3,5,3
+2026-07,Spiti,Trekking,Pine Loop,A,1,1,5,10,7,Positive,Support,coordinator,,,,,4,5,4,4,4,4,5,5,4,4,5
+2026-07,Spiti,Slow travel,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Spiti,Slow travel,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Spiti,Heritage,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Spiti,Trekking,Riverbend Cabs,B,1,1,5,10,7,Positive,Booking,booking,,,,,5,5,5,5,5,5,5,5,5,5,4
+2026-07,Spiti,Wildlife,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Spiti,Heritage,Riverbend Cabs,A,1,1,3,5,4,Negative,Transport,pickup,Travel delay,Travel delay,In progress,,3,3,4,3,4,3,4,3,3,3,2
+2026-07,Wayanad,Slow travel,Copper Trail,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Wayanad,Slow travel,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Wayanad,Heritage,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Wayanad,Slow travel,Pine Loop,B,1,1,5,9,7,Positive,Support,support,,,,,5,5,5,4,5,5,5,5,4,5,3
+2026-07,Wayanad,Slow travel,Pine Loop,A,1,1,5,10,6,Positive,Transport,driver,,,,,5,5,5,5,5,5,5,5,4,5,5
+2026-07,Wayanad,Trekking,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Wayanad,Wildlife,Riverbend Cabs,A,1,1,2,7,5,Negative,Transport,pickup,Travel delay,Travel delay,Resolved,80,3,3,3,3,2,2,3,3,2,2,2
+2026-07,Wayanad,Heritage,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Wayanad,Slow travel,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Ziro,Trekking,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Ziro,Slow travel,Juniper Wheels,B,1,1,4,9,5,Positive,Support,support,,,,,4,4,4,5,3,3,4,5,4,4,3
+2026-07,Ziro,Trekking,Juniper Wheels,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-07,Ziro,Wildlife,Pine Loop,A,1,1,4,7,7,Positive,Accommodation,hotel,,,,,4,4,4,4,4,3,4,4,5,5,4
+2026-07,Ziro,Wildlife,Riverbend Cabs,B,1,1,3,10,6,Neutral,Accommodation,room,,,,,3,5,4,3,3,3,5,4,4,4,3
+2026-07,Ziro,Trekking,Riverbend Cabs,A,1,1,3,6,6,Neutral,Transport,van,,Service recovery,Resolved,58,4,3,3,3,5,5,4,3,3,4,3
+2026-08,Coorg,Slow travel,Juniper Wheels,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Coorg,Trekking,Juniper Wheels,A,1,1,5,9,7,Positive,Transport,driver,,,,,4,4,5,5,4,5,5,4,5,4,5
+2026-08,Coorg,Slow travel,Juniper Wheels,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Coorg,Wildlife,Pine Loop,A,1,1,4,8,6,Negative,Safety,unsafe,,Safety,Resolved,9,4,4,3,5,3,4,2,4,4,4,3
+2026-08,Coorg,Heritage,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Coorg,Heritage,Pine Loop,B,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Hampi,Slow travel,Copper Trail,B,1,1,4,8,4,Negative,Transport,pickup,Travel delay,Travel delay,Resolved,9,3,3,4,2,4,4,4,3,3,3,2
+2026-08,Hampi,Heritage,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Hampi,Trekking,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Hampi,Wildlife,Juniper Wheels,A,1,1,2,4,3,Negative,Transport,pickup,Travel delay,Travel delay,In progress,,2,3,3,2,2,3,3,4,4,4,2
+2026-08,Hampi,Trekking,Juniper Wheels,B,1,1,5,10,6,Positive,Transport,driver,,,,,3,5,4,4,4,5,5,4,4,5,3
+2026-08,Hampi,Wildlife,Juniper Wheels,B,1,1,4,9,5,Positive,Support,coordinator,,,,,4,4,4,3,4,4,5,3,3,4,4
+2026-08,Hampi,Wildlife,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Hampi,Trekking,Riverbend Cabs,A,1,1,4,9,5,Positive,Activities,village,,,,,3,4,5,3,4,2,4,4,3,5,3
+2026-08,Hampi,Heritage,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Hampi,Slow travel,Riverbend Cabs,A,1,1,4,9,5,Positive,Support,support,,,,,3,4,3,3,3,3,5,3,2,3,3
+2026-08,Hampi,Wildlife,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Hampi,Trekking,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Hampi,Trekking,Riverbend Cabs,A,1,1,3,8,5,Neutral,Activities,village,,,,,3,3,3,5,4,4,4,5,4,5,3
+2026-08,Sikkim,Heritage,Copper Trail,A,1,1,4,9,6,Positive,Activities,guide,,,,,4,4,5,4,5,5,5,4,4,4,3
+2026-08,Sikkim,Wildlife,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Sikkim,Wildlife,Riverbend Cabs,B,1,1,4,9,5,Negative,Support,communication,Poor coordination,Poor coordination,Resolved,75,3,3,2,2,3,4,4,3,3,4,2
+2026-08,Sikkim,Wildlife,Riverbend Cabs,B,1,1,5,10,7,Positive,Support,coordinator,,,,,4,5,5,5,5,5,4,5,4,5,5
+2026-08,Spiti,Wildlife,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Spiti,Trekking,Juniper Wheels,B,1,1,4,7,7,Positive,Activities,village,,,,,5,4,5,5,5,5,5,5,4,5,5
+2026-08,Spiti,Trekking,Juniper Wheels,B,1,1,2,4,4,Negative,Accommodation,hotel,,Service recovery,In progress,,3,4,3,3,3,3,4,3,3,4,3
+2026-08,Spiti,Trekking,Pine Loop,A,1,1,4,7,7,Positive,Activities,village,,,,,3,4,4,4,4,5,4,5,3,4,3
+2026-08,Spiti,Trekking,Riverbend Cabs,B,1,1,4,10,5,Unrated,Other,Other,,,,,4,5,3,4,5,4,5,4,4,4,3
+2026-08,Spiti,Heritage,Riverbend Cabs,B,1,1,3,5,5,Neutral,Activities,village,,Service recovery,Resolved,22,3,3,3,5,4,3,3,4,4,4,4
+2026-08,Wayanad,Heritage,Copper Trail,B,1,1,4,7,5,Unrated,Other,Other,,,,,4,4,4,4,5,4,5,3,4,4,4
+2026-08,Wayanad,Trekking,Juniper Wheels,A,1,1,5,10,7,Positive,Activities,guide,,,,,5,5,5,4,5,5,5,4,4,5,5
+2026-08,Wayanad,Heritage,Juniper Wheels,B,1,1,2,4,3,Negative,Transport,driver,Driver problem,Driver problem,Resolved,90,3,3,3,2,4,4,4,4,3,2,2
+2026-08,Wayanad,Trekking,Juniper Wheels,B,1,1,4,0,7,Positive,Support,coordinator,,Service recovery,Resolved,41,5,4,3,4,4,5,4,5,5,4,5
+2026-08,Wayanad,Slow travel,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Wayanad,Heritage,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Wayanad,Heritage,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Wayanad,Trekking,Riverbend Cabs,A,1,1,3,7,4,Negative,Transport,pickup,Travel delay,Travel delay,Resolved,75,4,5,3,3,3,4,5,4,4,3,2
+2026-08,Wayanad,Wildlife,Riverbend Cabs,B,1,1,3,3,7,Neutral,Transport,van,,Service recovery,Resolved,69,5,4,3,5,4,4,5,4,4,4,3
+2026-08,Wayanad,Heritage,Riverbend Cabs,B,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Ziro,Wildlife,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Ziro,Trekking,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Ziro,Heritage,Juniper Wheels,A,1,1,5,10,6,Positive,Activities,village,,,,,5,4,5,4,5,5,5,5,4,5,4
+2026-08,Ziro,Heritage,Juniper Wheels,B,1,1,5,10,6,Positive,Support,support,,,,,4,4,4,4,4,4,4,5,3,5,4
+2026-08,Ziro,Slow travel,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Ziro,Wildlife,Pine Loop,B,1,1,4,7,6,Positive,Activities,village,,,,,5,4,4,4,5,4,5,4,4,4,4
+2026-08,Ziro,Trekking,Pine Loop,A,1,1,5,10,7,Positive,Activities,guide,,,,,4,5,5,5,4,5,5,5,5,5,5
+2026-08,Ziro,Trekking,Pine Loop,B,1,1,4,7,7,Positive,Transport,driver,,,,,4,5,4,5,4,5,4,5,4,5,5
+2026-08,Ziro,Wildlife,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-08,Ziro,Trekking,Riverbend Cabs,B,1,1,5,10,6,Positive,Sustainability,refill,,,,,5,5,5,5,5,5,5,5,5,4,5
+2026-09,Coorg,Wildlife,Copper Trail,B,1,1,5,10,7,Positive,Accommodation,hotel,,,,,5,4,5,4,5,5,4,4,5,5,4
+2026-09,Coorg,Trekking,Copper Trail,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Coorg,Trekking,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Coorg,Wildlife,Pine Loop,B,1,1,3,5,5,Neutral,Transport,van,,Service recovery,Resolved,42,4,4,4,4,3,4,5,4,3,4,4
+2026-09,Coorg,Trekking,Pine Loop,B,1,1,4,7,5,Positive,Transport,driver,,,,,3,3,4,4,4,3,4,4,2,4,3
+2026-09,Coorg,Wildlife,Pine Loop,B,1,1,1,3,5,Negative,Transport,pickup,Travel delay,Travel delay,Resolved,41,1,2,3,2,2,1,3,3,2,3,2
+2026-09,Coorg,Wildlife,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Hampi,Wildlife,Juniper Wheels,A,1,1,5,10,6,Positive,Sustainability,refill,,,,,5,4,4,5,5,5,5,5,4,5,4
+2026-09,Hampi,Slow travel,Juniper Wheels,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Hampi,Wildlife,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Hampi,Wildlife,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Hampi,Slow travel,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Hampi,Trekking,Riverbend Cabs,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Hampi,Heritage,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Hampi,Wildlife,Riverbend Cabs,B,1,1,4,8,6,Negative,Safety,unsafe,,Safety,Resolved,67,5,5,4,3,4,3,2,4,4,4,3
+2026-09,Hampi,Slow travel,Riverbend Cabs,A,1,1,3,7,4,Negative,Accommodation,room,Accommodation issue,Accommodation issue,In progress,,4,4,4,2,5,3,5,5,4,4,2
+2026-09,Hampi,Trekking,Riverbend Cabs,B,1,1,5,8,6,Positive,Accommodation,hotel,,,,,4,4,4,5,5,5,5,4,4,4,4
+2026-09,Sikkim,Wildlife,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Sikkim,Slow travel,Juniper Wheels,B,1,1,4,9,6,Positive,Support,coordinator,,,,,4,3,5,4,4,4,5,3,4,4,4
+2026-09,Sikkim,Slow travel,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Sikkim,Wildlife,Riverbend Cabs,B,1,1,4,9,7,Negative,Transport,driver,Driver problem,Driver problem,Resolved,61,4,4,5,4,5,5,3,4,4,4,2
+2026-09,Sikkim,Heritage,Riverbend Cabs,B,1,1,3,6,5,Neutral,Other,Other,,Service recovery,Resolved,61,5,5,4,5,4,3,4,4,2,4,3
+2026-09,Spiti,Slow travel,Copper Trail,B,1,1,2,5,3,Negative,Transport,driver,Driver problem,Driver problem,Resolved,72,3,3,3,3,3,3,4,3,3,2,2
+2026-09,Spiti,Heritage,Copper Trail,A,1,1,4,9,6,Positive,Booking,booking,,,,,4,4,4,5,5,4,4,4,4,3,3
+2026-09,Spiti,Trekking,Copper Trail,A,1,1,3,4,5,Negative,Transport,pickup,Travel delay,Travel delay,Resolved,45,4,3,4,2,4,3,4,3,3,3,2
+2026-09,Spiti,Slow travel,Copper Trail,B,1,1,3,7,6,Unrated,Other,Other,,,,,5,4,4,4,3,4,4,5,5,4,4
+2026-09,Spiti,Slow travel,Pine Loop,B,1,1,4,7,6,Positive,Accommodation,hotel,,,,,3,5,4,5,5,5,5,5,4,4,5
+2026-09,Spiti,Trekking,Pine Loop,B,1,1,5,9,7,Positive,Sustainability,refill,,,,,4,4,5,4,4,5,4,4,4,4,4
+2026-09,Spiti,Heritage,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Spiti,Slow travel,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Spiti,Trekking,Riverbend Cabs,A,1,1,4,10,5,Positive,Transport,driver,,,,,4,4,5,4,5,4,5,4,5,3,3
+2026-09,Wayanad,Slow travel,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Wayanad,Trekking,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Wayanad,Wildlife,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Wayanad,Trekking,Juniper Wheels,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Wayanad,Wildlife,Riverbend Cabs,B,1,1,4,9,7,Positive,Activities,village,,,,,4,3,3,3,4,4,5,5,5,4,3
+2026-09,Ziro,Wildlife,Copper Trail,A,1,1,5,10,6,Positive,Support,coordinator,,,,,4,5,4,4,4,4,4,4,4,4,4
+2026-09,Ziro,Wildlife,Copper Trail,A,1,1,5,10,7,Positive,Support,support,,,,,5,5,5,5,5,5,5,5,5,5,5
+2026-09,Ziro,Wildlife,Juniper Wheels,A,1,1,3,7,5,Neutral,Activities,village,,,,,4,4,3,3,3,5,5,3,4,3,4
+2026-09,Ziro,Heritage,Juniper Wheels,A,1,1,4,7,4,Positive,Sustainability,refill,,,,,4,3,4,5,4,4,5,4,3,4,3
+2026-09,Ziro,Trekking,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Ziro,Wildlife,Riverbend Cabs,B,1,1,5,10,7,Positive,Support,coordinator,,,,,5,5,5,5,5,5,5,5,4,5,5
+2026-09,Ziro,Heritage,Riverbend Cabs,A,1,1,3,6,5,Negative,Transport,pickup,Travel delay,Travel delay,Resolved,91,4,4,5,3,5,4,5,4,4,3,2
+2026-09,Ziro,Wildlife,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-09,Ziro,Wildlife,Riverbend Cabs,B,1,1,4,8,6,Positive,Support,coordinator,,,,,3,3,3,4,4,4,5,5,4,3,4
+2026-10,Coorg,Wildlife,Copper Trail,A,1,1,5,9,7,Positive,Support,support,,,,,5,5,5,5,5,5,5,5,5,5,5
+2026-10,Coorg,Wildlife,Copper Trail,A,1,1,5,10,6,Positive,Transport,driver,,,,,4,5,5,4,4,4,5,4,4,4,3
+2026-10,Coorg,Heritage,Juniper Wheels,B,1,1,4,7,6,Positive,Activities,guide,,,,,4,4,4,4,4,2,5,4,4,4,4
+2026-10,Coorg,Wildlife,Juniper Wheels,B,1,1,3,6,5,Neutral,Accommodation,room,,Service recovery,Resolved,81,4,5,4,4,4,4,5,4,3,5,3
+2026-10,Coorg,Heritage,Pine Loop,A,1,1,5,10,6,Positive,Booking,booking,,,,,4,4,4,4,4,4,5,5,5,5,4
+2026-10,Coorg,Trekking,Pine Loop,B,1,1,4,10,5,Positive,Transport,driver,,,,,3,3,2,4,4,4,4,3,3,4,3
+2026-10,Coorg,Slow travel,Riverbend Cabs,A,1,1,5,9,6,Positive,Support,coordinator,,,,,3,3,4,4,4,4,4,4,4,5,3
+2026-10,Coorg,Slow travel,Riverbend Cabs,A,1,1,4,7,6,Positive,Support,support,,,,,5,5,3,4,4,5,5,4,2,4,4
+2026-10,Coorg,Slow travel,Riverbend Cabs,A,1,1,2,4,4,Negative,Transport,pickup,Travel delay,Travel delay,Resolved,73,3,4,4,3,4,3,4,2,3,3,2
+2026-10,Coorg,Heritage,Riverbend Cabs,B,1,1,3,5,6,Neutral,Accommodation,room,,Service recovery,In progress,,4,3,4,4,4,4,4,3,4,3,3
+2026-10,Hampi,Heritage,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Hampi,Heritage,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Hampi,Wildlife,Copper Trail,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Hampi,Trekking,Copper Trail,B,1,1,4,8,5,Negative,Support,communication,Poor coordination,Poor coordination,Resolved,17,4,4,4,2,4,5,5,5,4,5,2
+2026-10,Hampi,Slow travel,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Hampi,Wildlife,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Hampi,Trekking,Pine Loop,A,1,1,4,9,6,Positive,Support,support,,,,,4,4,5,4,4,4,5,5,2,4,5
+2026-10,Hampi,Wildlife,Riverbend Cabs,B,1,1,3,8,6,Neutral,Transport,van,,,,,4,5,3,4,4,5,4,4,4,4,4
+2026-10,Hampi,Heritage,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Hampi,Trekking,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Hampi,Slow travel,Riverbend Cabs,A,1,1,4,8,5,Positive,Support,coordinator,,,,,4,3,3,4,5,3,4,3,2,3,3
+2026-10,Sikkim,Trekking,Copper Trail,B,1,1,3,6,5,Neutral,Transport,van,,Service recovery,Resolved,44,4,3,3,3,3,4,3,3,3,4,3
+2026-10,Sikkim,Slow travel,Juniper Wheels,B,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Sikkim,Wildlife,Juniper Wheels,B,1,1,4,5,6,Positive,Support,support,,Service recovery,Resolved,21,4,4,5,4,5,3,5,4,4,4,5
+2026-10,Sikkim,Slow travel,Pine Loop,B,1,1,5,10,7,Positive,Sustainability,refill,,,,,5,5,4,5,5,5,5,5,5,5,4
+2026-10,Sikkim,Wildlife,Pine Loop,A,1,1,3,4,6,Neutral,Activities,village,,Service recovery,Resolved,63,4,3,4,5,3,5,4,3,5,5,4
+2026-10,Spiti,Slow travel,Copper Trail,B,1,1,3,5,6,Neutral,Accommodation,room,,Service recovery,Resolved,6,4,4,4,4,4,3,4,4,3,3,3
+2026-10,Spiti,Wildlife,Juniper Wheels,A,1,1,4,10,5,Positive,Support,support,,,,,3,4,4,3,3,3,4,3,4,4,4
+2026-10,Spiti,Slow travel,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Spiti,Heritage,Pine Loop,A,1,1,3,6,5,Neutral,Other,Other,,Service recovery,Resolved,74,3,3,4,3,3,3,3,3,4,2,3
+2026-10,Spiti,Trekking,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Spiti,Slow travel,Riverbend Cabs,B,1,1,5,9,7,Positive,Support,support,,,,,5,4,5,5,5,4,5,5,5,4,4
+2026-10,Spiti,Wildlife,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Wayanad,Heritage,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Wayanad,Slow travel,Copper Trail,A,1,1,4,8,5,Negative,Transport,pickup,Travel delay,Travel delay,Resolved,84,5,5,5,4,5,5,5,5,5,5,2
+2026-10,Wayanad,Heritage,Copper Trail,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Wayanad,Heritage,Juniper Wheels,A,1,1,5,10,7,Positive,Booking,booking,,,,,5,5,5,5,4,5,5,5,4,5,5
+2026-10,Wayanad,Trekking,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Wayanad,Slow travel,Pine Loop,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Wayanad,Trekking,Pine Loop,A,1,1,3,8,5,Neutral,Activities,village,,,,,4,3,5,3,3,4,5,3,4,4,4
+2026-10,Wayanad,Slow travel,Pine Loop,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Wayanad,Slow travel,Pine Loop,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Wayanad,Trekking,Riverbend Cabs,A,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Wayanad,Heritage,Riverbend Cabs,B,1,1,4,9,5,Positive,Activities,village,,,,,4,4,3,4,5,4,4,3,3,4,3
+2026-10,Wayanad,Wildlife,Riverbend Cabs,A,1,1,4,8,5,Positive,Support,coordinator,,,,,4,4,4,3,4,5,4,4,4,3,3
+2026-10,Wayanad,Slow travel,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Ziro,Slow travel,Copper Trail,B,1,1,5,9,7,Positive,Transport,driver,,,,,5,4,4,4,4,5,5,5,5,5,4
+2026-10,Ziro,Heritage,Copper Trail,A,1,1,4,9,6,Positive,Activities,guide,,,,,3,4,3,3,4,3,5,3,4,4,3
+2026-10,Ziro,Wildlife,Juniper Wheels,B,1,1,3,7,6,Neutral,Other,Other,,,,,4,4,4,3,4,5,5,4,3,4,4
+2026-10,Ziro,Wildlife,Pine Loop,A,1,1,4,7,7,Unrated,Other,Other,,,,,5,5,5,4,5,4,5,4,5,4,3
+2026-10,Ziro,Slow travel,Pine Loop,A,1,1,5,10,6,Positive,Support,support,,,,,4,4,3,4,3,3,5,3,4,4,3
+2026-10,Ziro,Trekking,Pine Loop,B,1,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Ziro,Wildlife,Pine Loop,A,1,1,4,9,5,Positive,Activities,guide,,,,,3,3,4,4,4,5,5,4,3,4,3
+2026-10,Ziro,Heritage,Riverbend Cabs,A,1,1,4,10,5,Positive,Accommodation,hotel,,,,,4,5,5,5,4,4,4,4,4,3,3
+2026-10,Ziro,Heritage,Riverbend Cabs,A,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Ziro,Heritage,Riverbend Cabs,B,0,0,,,,,,,,,,,,,,,,,,,,,
+2026-10,Ziro,Wildlife,Riverbend Cabs,B,1,1,3,6,5,Negative,Accommodation,room,Accommodation issue,Accommodation issue,Resolved,46,4,5,3,5,5,5,4,4,4,4,2
